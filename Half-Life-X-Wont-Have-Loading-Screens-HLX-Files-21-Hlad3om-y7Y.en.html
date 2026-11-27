@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Half-Life X Won’t Have Loading Screens - HLX Files #21</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Research notes on Tyler McVicker's HLX coverage. Derived analysis only.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-bar">
+<a class="brand" href="index.html">HLX Research Database</a>
+<nav>
+<a href="claims.html">Claims</a>
+<a href="appendix-video-stats.html">Stats</a>
+<a href="sources/README.html">Sources</a>
+<a href="data.html">Data</a>
+</nav>
+</header>
+<p class="site-note">Derived analysis only. No transcripts, subtitle files or
+source video are hosted here; quotations are short and attributed, and every
+summary links to the original video.</p>
+<main>
+<h1 id="half-life-x-wont-have-loading-screens---hlx-files-21">Half-Life X Won’t Have Loading Screens - HLX Files #21</h1>
+
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td>Video ID</td>
+<td><code>Hlad3om-y7Y</code></td>
+</tr>
+
+<tr>
+<td>URL</td>
+<td><a href="https://www.youtube.com/watch?v=Hlad3om-y7Y">https://www.youtube.com/watch?v=Hlad3om-y7Y</a></td>
+</tr>
+
+<tr>
+<td>Release date</td>
+<td>2026-11-23</td>
+</tr>
+
+<tr>
+<td>Duration</td>
+<td>0:12:02</td>
+</tr>
+
+<tr>
+<td>Series</td>
+<td>HLX Files</td>
+</tr>
+</tbody>
+</table>
+<p>| Summary status | <code>complete</code> |</p>
+
+<h2 id="overview">Overview</h2>
+
+<p>Tyler opens by ruling out an HLX appearance at The Game Awards 2026, reading Geoff
+Keighley&rsquo;s Half-Life posts as show promotion rather than a hint. The substance is
+a Dota 2 update that exposed Source 2 level-streaming code, which he treats as
+evidence that HLX will have very few loading screens. He also reports an NPC
+stance switch, a Vulkan/Ray Reconstruction link, Pulse reading and embedding
+scripted sequences, a new <code>skill 0</code> difficulty, and autosave during streaming.
+He is explicit that engine code appearing in a public branch does not prove it
+landed in the HLX branch in the same window, and closes with an admitted
+&ldquo;baseless&rdquo; lean toward 2027. The title calls the project &ldquo;Half-Life X&rdquo;; the
+episode itself continues to say HLX.</p>
+
+<h2 id="mentioned-events">Mentioned events</h2>
+
+<h3 id="no-hlx-at-the-game-awards-2026">No HLX at The Game Awards 2026</h3>
+
+<ul>
+<li><strong>Description:</strong> Tyler predicts HLX will not appear at The Game Awards 2026, after Geoff Keighley (captioned &ldquo;Jeff Keeley&rdquo;) posted about Half-Life 2&rsquo;s 22nd anniversary, a clip announcing the <em>Half-Life: Alyx</em> trailer, and general Half-Life sentimentality. Tyler calls this normal show promotion and says the 2024 prediction that HLX might appear at The Game Awards produced &ldquo;one of the most bilious and angry reactions&rdquo; he has received, after which he stopped assuming Valve would hit an event with external deadlines.</li>
+<li><strong>Confidence:</strong> Speculation — an explicit prediction (&ldquo;No, I don&rsquo;t think we&rsquo;ll see HLX at The Game Awards this year&rdquo;; &ldquo;he won&rsquo;t be there&rdquo;), offered with the caveat that he would celebrate being wrong.</li>
+<li><strong>Category:</strong> Marketing</li>
+<li><strong>Source:</strong> Tyler&rsquo;s analysis of Keighley&rsquo;s social-media posts</li>
+<li><strong>Earlier mentions:</strong> Tyler refers back to his own 2024 video predicting an HLX appearance at The Game Awards, without naming it or its ID.</li>
+<li><strong>Verification:</strong> needs follow-up — the 2026 show itself settles it; a no-show confirms the prediction but is not evidence about the game.</li>
+</ul>
+
+<h3 id="level-streaming-and-the-end-of-loading-screens">Level streaming and the end of loading screens</h3>
+
+<ul>
+<li><strong>Description:</strong> A Dota 2 engine update contains level-streaming code that Tyler reads as the strongest evidence yet that HLX has &ldquo;a minimum of loading screens.&rdquo; The code keeps an independent save per streamed map for both server and client; carries items attached to or held by the player across levels while streaming; transfers bullet holes and other decals through the teleport trigger between streamed geometry; lets the level-change trigger roll back, making a return to earlier levels a deliberate feature rather than an exploit; preserves object state in shared geometry even for objects unrelated to the player; and lets scripted sequences wait on the player&rsquo;s position. Tyler notes the game still loads on launch.</li>
+<li><strong>Confidence:</strong> Mixed — the code is a primary artifact in the public Dota 2 branch, but Dota 2&rsquo;s MOBA map does not need continuous streaming, so the destination is inferred rather than stated.</li>
+<li><strong>Category:</strong> Engine feature</li>
+<li><strong>Source:</strong> Datamine of the Dota 2 update</li>
+<li><strong>Earlier mentions:</strong> None identified in this video.</li>
+<li><strong>Verification:</strong> needs follow-up — an HLX build, Hammer/level-authoring notes, or the same code appearing in a Half-Life-specific branch would confirm the game uses it.</li>
+</ul>
+
+<h3 id="mapper--and-ai-set-npc-stance">Mapper- and AI-set NPC stance</h3>
+
+<ul>
+<li><strong>Description:</strong> The same update adds an NPC stance switch that the AI or, in some circumstances, the mapper can set, so NPCs can be made to stand, crouch or otherwise change posture by context. Tyler links it to the cover-preview helper discussed in the previous episode, calls it a small AI tweak, and says it was probably not being added now but ended up in the public branch anyway.</li>
+<li><strong>Confidence:</strong> Mixed — the feature is present in the public code; its relationship to the cover system and to HLX is Tyler&rsquo;s inference.</li>
+<li><strong>Category:</strong> Engine feature</li>
+<li><strong>Source:</strong> Datamine of the Dota 2 update</li>
+<li><strong>Earlier mentions:</strong> HLX Files #20 (2026-10-22) — the cover-preview helper that renders cover size against the player&rsquo;s collision shell in Hammer.</li>
+<li><strong>Verification:</strong> needs follow-up — HLX NPC authoring docs or a build where the stance parameter is used.</li>
+</ul>
+
+<h3 id="vulkan-renderer-and-nvidia-ray-reconstruction">Vulkan renderer and NVIDIA Ray Reconstruction</h3>
+
+<ul>
+<li><strong>Description:</strong> The update contains direct references linking the Source 2 Vulkan renderer to NVIDIA Ray Reconstruction (captioned &ldquo;Ray Reconstruct&rdquo;), the DLSS ray-tracing denoiser that cleans up noise from lower-quality tracing.</li>
+<li><strong>Confidence:</strong> Mixed — the references are a primary artifact; that HLX ships with ray tracing is inference.</li>
+<li><strong>Category:</strong> Engine feature</li>
+<li><strong>Source:</strong> Datamine of the Dota 2 update</li>
+<li><strong>Earlier mentions:</strong> None identified in this video.</li>
+<li><strong>Verification:</strong> needs follow-up — an HLX build exposing the renderer path, or a shipping Source 2 title using it.</li>
+</ul>
+
+<h3 id="pulse-can-read-and-embed-choreographed-scenes">Pulse can read and embed choreographed scenes</h3>
+
+<ul>
+<li><strong>Description:</strong> Pulse, Valve&rsquo;s visual scripting system, can now read &ldquo;choreographed scenes&rdquo; (Source 2 scripted sequences) and be embedded in them. Tyler says this lets the player&rsquo;s actions be reproduced inside a scripted sequence when the player is in a given environment and looking at a given object, and that it also allows taking and returning camera control. The Source engine and <em>Half-Life: Alyx</em> did similar things through map logic; Pulse now writes it directly in the visual scripting graph.</li>
+<li><strong>Confidence:</strong> Mixed — the capability is in the public code; the HLX use case is Tyler&rsquo;s reading.</li>
+<li><strong>Category:</strong> Engine feature</li>
+<li><strong>Source:</strong> Datamine of the Dota 2 update</li>
+<li><strong>Earlier mentions:</strong> None identified in this video.</li>
+<li><strong>Verification:</strong> needs follow-up — HLX map logic or scripted-sequence assets that use the Pulse binding.</li>
+</ul>
+
+<h3 id="skill-0-difficulty-level"><code>skill 0</code> difficulty level</h3>
+
+<ul>
+<li><strong>Description:</strong> The <code>skill</code> console command, which dates to Quake and sets gameplay difficulty from 1 to 3, now accepts <code>skill 0</code> in Dota 2 — a level below &ldquo;easy.&rdquo; Tyler compares it to <em>Half-Life: Alyx</em>&rsquo;s story mode, which he says was specific to Alyx and never carried into the mainline Source 2 branch, and notes Dota 2 has no need for it.</li>
+<li><strong>Confidence:</strong> Mixed — the command change is observable; that it corresponds to a story difficulty for HLX is inference.</li>
+<li><strong>Category:</strong> Gameplay</li>
+<li><strong>Source:</strong> Datamine of the Dota 2 update</li>
+<li><strong>Earlier mentions:</strong> None identified in this video.</li>
+<li><strong>Verification:</strong> needs follow-up — HLX difficulty configuration or a menu/settings reference to a story mode.</li>
+</ul>
+
+<h3 id="autosave-during-streaming-and-camera-control-entities">Autosave during streaming and camera-control entities</h3>
+
+<ul>
+<li><strong>Description:</strong> Autosave was improved so the game can save while streaming levels, which Tyler says is something designed only for a single-player campaign. He also notes entities that take camera control away from the player and then return it, without committing to a use.</li>
+<li><strong>Confidence:</strong> Mixed — both behaviours are in the code; the single-player reading is Tyler&rsquo;s.</li>
+<li><strong>Category:</strong> Engine feature</li>
+<li><strong>Source:</strong> Datamine of the Dota 2 update</li>
+<li><strong>Earlier mentions:</strong> None identified in this video.</li>
+<li><strong>Verification:</strong> needs follow-up — HLX save-system behaviour or scripted camera sequences in a build.</li>
+</ul>
+
+<h3 id="hlx-in-development-per-mike-morasky">HLX in development per Mike Morasky</h3>
+
+<ul>
+<li><strong>Description:</strong> Tyler says &ldquo;Mike Moraski&rdquo; (captioned; likely Valve&rsquo;s Mike Morasky) mentioned HLX last month, and treats that as confirmation the game is in development. He gives no quote, date or venue, and moves on immediately.</li>
+<li><strong>Confidence:</strong> Unclear — a secondhand paraphrase with a caption-garbled name and no quotation, so neither the wording nor the context can be checked from this video.</li>
+<li><strong>Category:</strong> Development state</li>
+<li><strong>Source:</strong> Tyler&rsquo;s analysis, citing an unnamed earlier statement</li>
+<li><strong>Earlier mentions:</strong> None identified in this video.</li>
+<li><strong>Verification:</strong> needs follow-up — locate the original statement, confirm the speaker and quote it; until then this is a name plus a claim.</li>
+</ul>
+
+<h3 id="2027-release-lean">2027 release lean</h3>
+
+<ul>
+<li><strong>Description:</strong> In a closing segment introduced as &ldquo;baseless speculation,&rdquo; Tyler says 2027 &ldquo;would be a good year,&rdquo; while stating there is no evidence for it. A &ldquo;secret code&rdquo; joke of 2029 follows.</li>
+<li><strong>Confidence:</strong> Speculation — he labels it baseless himself; no artifact, pattern or source is offered.</li>
+<li><strong>Category:</strong> Release date</li>
+<li><strong>Source:</strong> Tyler&rsquo;s analysis</li>
+<li><strong>Earlier mentions:</strong> None identified in this video; it continues the release-timing thread after #20 (2026-10-22) without citing it.</li>
+<li><strong>Verification:</strong> unverified — only an announcement or dated store/build evidence could settle it.</li>
+</ul>
+
+<h3 id="gta-vi-and-valves-attention">GTA VI and Valve&rsquo;s attention</h3>
+
+<ul>
+<li><strong>Description:</strong> Tyler says GTA VI has just released and that Valve is &ldquo;obsessed&rdquo; with it, joking that most Valve employees are not working on HLX right now because they are playing it.</li>
+<li><strong>Confidence:</strong> Mixed — the GTA VI release is asserted as common knowledge; the effect on Valve&rsquo;s output is a joke-level inference.</li>
+<li><strong>Category:</strong> Development state</li>
+<li><strong>Source:</strong> Tyler&rsquo;s analysis</li>
+<li><strong>Earlier mentions:</strong> None identified in this video.</li>
+<li><strong>Verification:</strong> unverified — no artifact could confirm workplace attention; treat as commentary.</li>
+</ul>
+
+<h2 id="new-or-changed-in-this-video">New or changed in this video</h2>
+
+<ul>
+<li>First report of level streaming in the public Source 2 branch with per-map saves, cross-level item and decal transfer, and a rollback on the level-change trigger; Tyler upgrades this to &ldquo;HLX will have a minimum of loading screens.&rdquo;</li>
+<li>Pulse gains the ability to read and be embedded in scripted sequences and to take camera control, moving behaviour that used map logic into the visual scripting system.</li>
+<li><code>skill 0</code> appears in Dota 2, a difficulty below &ldquo;easy&rdquo; that Tyler likens to <em>Alyx</em>&rsquo;s story mode.</li>
+<li>The Vulkan renderer is linked to NVIDIA Ray Reconstruction.</li>
+<li>No TGA 2026 appearance, and the first explicit lean toward 2027 (self-labelled baseless).</li>
+<li>The video title uses &ldquo;Half-Life X&rdquo; instead of &ldquo;HLX&rdquo;; the narration does not explain the change.</li>
+<li>Explicit scope caveat: engine code in a public update does not mean it entered the HLX branch in the same window, and none of these findings appeared in CS2 or Deadlock at the time of writing.</li>
+</ul>
+
+<h2 id="notable-quotes">Notable quotes</h2>
+
+<ul>
+<li>&ldquo;we have confirmation that HLX will have a minimum of loading screens&rdquo; — level-streaming findings.</li>
+<li>&ldquo;No, I don&rsquo;t think we&rsquo;ll see HLX at The Game Awards this year.&rdquo; — opening prediction.</li>
+<li>&ldquo;even if something is added to the engine in one of these updates, it does not necessarily mean that it was added to the HLX development branch&rdquo; — scope caveat.</li>
+<li>&ldquo;none of what we just talked about appeared in either Counter-Strike 2 or Deadlock, at least at the time of writing.&rdquo; — limits of the datamine.</li>
+<li>&ldquo;I think 2027 would be a good year, although there is no evidence to support this&rdquo; — closing speculation.</li>
+</ul>
+
+<h2 id="open-questions">Open questions</h2>
+
+<ul>
+<li>Is the streaming code destined for HLX, or is it shared engine work that merely appeared in Dota 2 first?</li>
+<li>What did Mike Morasky actually say about HLX, where, and when?</li>
+<li>Does <code>skill 0</code> correspond to a story difficulty, or is it an unrelated Dota 2 change?</li>
+<li>Is &ldquo;Half-Life X&rdquo; in the title a naming change or only a stylistic choice?</li>
+<li>What, if anything, underpins the 2027 lean beyond the absence of a 2026 announcement?</li>
+</ul>
+</main>
+<footer class="site-foot">
+<p>Independent research notes on Tyler McVicker's HLX coverage. Not affiliated
+with Valve or with Tyler McVicker.</p>
+<p><strong>HLX is a datamined codename.</strong> Tyler identifies it as
+Half-Life 3; Valve has never confirmed that, and no official release date,
+window or announcement exists.</p>
+</footer>
+</body>
+</html>
