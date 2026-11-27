@@ -31,4 +31,9 @@ SRC-VID-Bx400IBgZVo	video	The Steam Frame Situation is a Nightmare	https://www.y
 SRC-VID-jpvsGr1sQAk	video	The Steam Frame is $1059 & HLA Runs @ 36FPS Reprojected to 72	https://www.youtube.com/watch?v=jpvsGr1sQAk	2026-09-14	Primary source video; transcript and summary are local.
 SRC-VID-5nR6GfshoYw	video	Please Be Chill, Valve Said HLX Out Loud - HLX Files #20	https://www.youtube.com/watch?v=5nR6GfshoYw	2026-10-22	Primary source video; transcript and summary are local.
 SRC-VID-Hlad3om-y7Y	video	Half-Life X Won’t Have Loading Screens - HLX Files #21	https://www.youtube.com/watch?v=Hlad3om-y7Y	2026-11-23	Primary source video; transcript and summary are local.
+SRC-EXT-01	official	The Game Awards 2026	https://thegameawards.com/	2026-12-10	Nominees published 2026-11-17; no Half-Life title in any category.
+SRC-EXT-02	press	PC Gamer: Valve dev said HLX out loud	https://www.pcgamer.com/games/fps/half-life-3-re-re-re-confirmed-a-valve-dev-just-said-hlx-out-loud/	2026-10-22	GameSoundCon panel 2026-10-21; Morasky named HLX.
+SRC-EXT-03	official	Dota 2 7.42 patch notes	https://www.dota2.com/patches/7.42	2026-11-18	Gameplay-only notes; no engine streaming documented.
+SRC-EXT-04	official	NVIDIA Vulkan DLSS-RR sample	https://github.com/nvpro-samples/vk_denoise_dlssrr		Ray Reconstruction integrates directly with Vulkan.
+SRC-EXT-05	official	Steam Hardware update, reservations cleared	https://store.steampowered.com/news/group/45479024/view/687522235410285038	2026-11-19	Steam Machine 512GB reservations filled.
 SRC-MIRO-01	board	HLX research Miro board	https://miro.com/app/board/uXjVINqBTwM=/		Login-gated; snapshot may capture only the sign-in page. Board export is the durable copy of the board's contents.

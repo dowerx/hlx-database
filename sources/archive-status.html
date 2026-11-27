@@ -37,7 +37,7 @@ summary links to the original video.</p>
 <tbody>
 <tr>
 <td>URLs tracked</td>
-<td align="right">33</td>
+<td align="right">38</td>
 </tr>
 
 <tr>
@@ -47,7 +47,7 @@ summary links to the original video.</p>
 
 <tr>
 <td>Failed / rate-limited</td>
-<td align="right">0</td>
+<td align="right">5</td>
 </tr>
 
 <tr>
@@ -61,6 +61,58 @@ summary links to the original video.</p>
 </tr>
 </tbody>
 </table>
+
+<h2 id="needs-a-retry">Needs a retry</h2>
+
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Kind</th>
+<th>Status</th>
+<th>Note</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td>SRC-EXT-01</td>
+<td>official</td>
+<td>error</td>
+<td>HTTP 520</td>
+</tr>
+
+<tr>
+<td>SRC-EXT-02</td>
+<td>press</td>
+<td>error</td>
+<td>TimeoutError: timed out</td>
+</tr>
+
+<tr>
+<td>SRC-EXT-03</td>
+<td>official</td>
+<td>error</td>
+<td>TimeoutError: timed out</td>
+</tr>
+
+<tr>
+<td>SRC-EXT-04</td>
+<td>official</td>
+<td>error</td>
+<td>HTTP 523</td>
+</tr>
+
+<tr>
+<td>SRC-EXT-05</td>
+<td>official</td>
+<td>error</td>
+<td>TimeoutError: timed out</td>
+</tr>
+</tbody>
+</table>
+<p>These rows are resumable: a later run skips anything already archived,
+so a pause is enough to retry them.</p>
 
 <h2 id="blocked-by-site-policy">Blocked by site policy</h2>
 
